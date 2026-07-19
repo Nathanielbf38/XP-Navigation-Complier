@@ -1,0 +1,9 @@
+{
+    "root_directory": "C:\\X-Plane 11",
+    "file_collection": [
+        "\\Resources\\default data\\earth_fix.dat",
+        "\\Resources\\default data\\earth_nav.dat",
+        "\\Resources\\default scenery\\default apt dat\\Earth nav data\\apt.dat"
+    ],
+    "is_inserted": true
+}

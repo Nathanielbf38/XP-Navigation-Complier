@@ -1,0 +1,18 @@
+[
+    {
+        "template": "Washington State",
+        "coordinates": {
+            "latitudes": [],
+            "longitudes": []
+        },
+        "total_entries": 2340
+    }, 
+    {
+        "template": "New Providence - Bahamas",
+        "coordinates": {
+            "latitudes": [],
+            "longitudes": []
+        },
+        "total_entries": 2340
+    }
+]
